@@ -66,15 +66,15 @@ STOPWATCH/
 
 ## 🌐 Live Demo
 
-GitHub Pages: https://krishna-7781.github.io/SCT_WD_2/
+GitHub Pages: https://2420030640.github.io/SCT_WD_2/
 
 ## 📁 Repository
 
-GitHub Repository: https://github.com/Krishna-7781/SCT_WD_2
+GitHub Repository: https://github.com/2420030640/SCT_WD_2/
 
 ## 👨‍💻 Author
 
-**A Sudarsan Krishna**
+**A Sruti Vidya**
 
 B.Tech CSE Student
 
